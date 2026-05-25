@@ -1,0 +1,59 @@
+body {
+    background-image: linear-gradient(to right, #a6c1ee, #fbc2eb);  /* 渐变色设置 */
+}
+
+.login {
+    margin: 100px auto;
+    background-color: #f8b864;
+    width: 450px;
+    height: 600px;
+    text-align: center;
+    border-radius: 30px;  /* 圆角边框 */
+}
+
+.title {
+    font-size: 35px;
+    padding-top: 30px;
+}
+
+.username, .password {
+    padding-left: 7px;
+    margin-top: 20px;
+    border-radius: 5px;  /* 圆角边框 */
+    height: 30px;
+    width: 320px;
+    border: none;  /* 去除输入框边框 */
+    background: white;
+    outline: none;  /* 去除输入时的边框 */
+}
+
+.login_bt {
+    background-image: linear-gradient(to right, #a6c1ee, #fbc2eb);
+    height: 30px;
+    width: 260px;
+    margin-top: 30px;
+    border: none;
+    border-radius: 5px;
+}
+
+.login_bt:hover {
+    background-image: linear-gradient(to right, #fbc2eb, #a6c1ee);
+}
+
+.tips {
+    margin-top: 30px;
+    color: black;
+}
+
+a {
+    text-decoration: none;  /* 去除a标签下划线 */
+    color: black;
+}
+
+.register:hover {
+    color: #00c3b4;
+}
+
+#tips {
+    font-size: 5px;
+}

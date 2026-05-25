@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>简单选择器</title>
+    <style>
+        /*作用于所有段落标签*/
+        p {
+          color: #11aee2;
+          font-size: 25px;
+        }
+        /*作用于属性为p1的段落*/
+        p.p1 {
+            color: red;
+            font-size: 30px;
+        }
+        /*作用于属性为p2的段落*/
+        p.p2 {
+            color: blue;
+            font-size: 15px;
+        }
+    </style>
+</head>
+<body>
+    <p class="p1">段落1，我的属性是p1</p>
+    <p class="p2">段落2，我的属性是p2</p>
+    <p class="p1 p2">段落3，我的属性是p1和p2</p>
+    <p class="p2 p1">段落4，我的属性是p1和p2</p>
+    <p>段落5，我没有属性</p>
+
+</body>
+</html>

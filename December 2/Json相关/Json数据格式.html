@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>json数据格式</title>
+    <script src="../../JqueryModule/jquery.js"></script>
+    <script>
+        /*对象类型的json数据*/
+        var oStudent = '{"name": "张三", "age": 18}';
+        var json1 = JSON.parse(oStudent);
+        console.log(json1);
+
+        /*数组类型的对象格式*/
+        var oTeacher = '[{"name": "梁老师", "age": 27}]'
+        var json2 = JSON.parse(oTeacher);
+        console.log(json2);
+    </script>
+</head>
+<body>
+
+</body>
+</html>

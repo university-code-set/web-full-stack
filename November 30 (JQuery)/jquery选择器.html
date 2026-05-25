@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="../JqueryModule/jquery.js"></script>
+    <script>
+        $(function () {
+            // 标签选择器(通过标签名直接获取整个p标签)
+            let a = $('p'); // 获取p标签
+            // alert(a.length);  返回p标签的数量
+
+            /*通过jquery的方式设置标签的样式*/
+            a.css({'color': 'red'});
+
+            // 通过id选择器获取div标签
+            let id_div1 = $('#div1');
+            alert('id_div1:  ' + id_div1);
+
+            // 通过类名选择器获取div标签
+            let class_div1 = $('.div1');
+            alert('class_div1:  ' + class_div1)
+
+            /*通过层级选择器获取标签*/
+            let level_div = $('p div');
+            alert('level_div:  ' + level_div);
+
+            /*通过属性选择器获取标签*/
+            let attribute_input1 = $('input[type=text]');
+            let attribute_input2 = $('input[type=password]');
+            alert('attribute_input1:  ' + attribute_input1);
+            alert('attribute_input2:  ' + attribute_input2);
+        })
+    </script>
+
+</head>
+<body>
+    <p>HelloWorld</p>
+    <p>HelloWorld</p>
+    <div id="div1">这是一个div标签，id是div1</div>
+        <div class="div1">这是一个div标签，属性是div1</div>
+    <p>
+        <div>这是一个依附在一个段落标签里的div标签</div>
+    </p>
+    <input type="text">
+    <input type="password">
+</body>
+</html>

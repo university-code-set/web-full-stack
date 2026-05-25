@@ -1,0 +1,14 @@
+# 选择集转移
+
+```
+选择集转移就是以选择的标签为参照，然后获取转移后的标签
+```
+
+- $('#box').prev(); 表示选择id是box元素的上一个的同级元素
+- $('#box').prevAll(); 表示选择id是box元素的上面所有的同级元素
+- $('#box').next(); 表示选择id是box元素的下一个的同级元素
+- $('#box').nextAll(); 表示选择id是box元素的下面所有的同级元素
+- $('#box').parent(); 表示选择id是box元素的父元素
+- $('#box').children(); 表示选择id是box元素的所有子元素
+- $('#box').siblings(); 表示选择id是box元素的其它同级元素
+- $('#box').find('.myClass'); 表示选择id是box元素的class等于myClass的元素

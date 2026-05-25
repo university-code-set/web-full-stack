@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>自定义js对象</title>
+    <script>
+      /*自定义js对象的方式有两种*/
+
+      /*1.使用顶级类创建对象*/
+      var oTeacher = new Object();
+      oTeacher.name = '张老师';  // 为这个对象添加属性
+      oTeacher.age = 24;  // 为这个对象添加属性
+      oTeacher.show = function () {  // 为该对象添加类方法
+          alert("我是一个老师");
+      }
+      oTeacher.show(); // 调用类方法
+      /*2.使用字面量进行创建js对象*/
+      var oStudent = {
+          name: '张三',
+          age: 18,
+          show: function () {
+              alert("我是一个学生")
+          }
+      }
+      oStudent.show();  // 调用类方法
+
+    </script>
+</head>
+<body>
+
+</body>
+</html>

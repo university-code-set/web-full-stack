@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>methods事件</title>
+    <script src="vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <!--点击一次，count就加1-->
+        <button v-on:click="count += 1">点我</button>
+        <p>以上按钮已经点击{{count}}次</p>
+        <button v-on:click="login">登录</button>
+        <button v-on:click="add()">点击一次+1</button>
+    </div>
+
+</body>
+<script>
+    let app = new Vue({
+        el: '#app',
+        data: {
+            count: 0,
+        },
+        methods: {
+            login: function () {
+                alert('我被点击了');
+            },
+            add: function () {
+                this.count += 1;
+                alert(this.count);
+            }
+        },
+    })
+</script>
+</html>

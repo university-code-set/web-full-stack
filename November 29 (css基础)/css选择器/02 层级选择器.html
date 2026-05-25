@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>层级选择器</title>
+    <style>
+        /*所有的div标签里的p标签及它的子标签具有的属性*/
+        div p{
+            color: aqua;
+        }
+        /*属性为div1的标签里的的p标签具有的属性*/
+        .div1 p {
+            color: #7f90ff;
+        }
+        /*属性为div2的标签里的span标签具有的属性*/
+        .div2 span {
+            color: black;
+        }
+        /*属性为div3中的具有a1属性的标签具有的属性*/
+        .div3 .a1 {
+            color: gold;
+        }
+    </style>
+</head>
+<body>
+    <div class="div1">
+        <p>这是一个依附在div容器里的段落</p>
+    </div>
+    <div class="div2">
+        <span>这是一个依附在div容器里的span标签</span>
+    </div>
+    <div class="div3">
+        <p>
+            <a class="a1">这是一个依附在div容器里的a标签，我的属性是a1</a>
+        </p>
+        <p>
+            <a>我是一个普通的a标签，不具有任何属性，但我有颜色</a>
+        </p>
+    </div>
+
+</body>
+</html>

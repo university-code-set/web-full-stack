@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>js操作html标签</title>
+    <script>
+        window.onload = function () {
+            let oInput = document.getElementById('judge');  // 通过id来获取input标签
+            let oValue = oInput.value;  // 读取该标签的value属性
+            let oClass = oInput.className;  // 读取该标签的class属性,注意此处写的是className，而不是class
+            let oP = document.getElementById("p001"); // 通过id来获取p标签
+            oP.className = 'p2'; // 修改p标签的class属性
+            oP.style.color = 'green'; // 修改颜色为绿色
+            oP.style.fontSize = '50px';  // 修改字体大小为50px
+        }
+    </script>
+    <style>
+        .p1 {
+            color: #11aee2;
+            font-size: 25px;
+        }
+        .p2 {
+            color: red;
+            font-size: 40px;
+        }
+    </style>
+</head>
+<body>
+    <input type="text" value="请输入一个数字" id="judge" class="judge_number">
+    <button>验证</button>
+    <p class="p1" id="p001">这是一个段落</p>
+</body>
+</html>

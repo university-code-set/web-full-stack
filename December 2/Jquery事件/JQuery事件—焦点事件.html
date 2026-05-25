@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>焦点事件</title>
+    <script src="../../JqueryModule/jquery.js"></script>
+    <script>
+      $(function () {
+          let text1 = $('#text1');
+          text1.on('focus', function () {  // 焦点事件
+              $(this).css({'background': 'green'});
+              $(this).val('请输入内容');
+
+          });
+          text1.on('blur', function () {  // 失去焦点
+              $(this).val('当前窗口失去焦点');
+              $(this).css({'background': 'red'});
+          });
+      })
+
+    </script>
+</head>
+<body>
+    <label>
+        <input type="text" value="点我有惊喜" id="text1">
+    </label>
+</body>
+</html>

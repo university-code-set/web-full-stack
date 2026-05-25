@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>表单验证</title>
+    <script>
+        function judge() {
+            let oInput = document.getElementById('input_1');
+            let oResult = oInput.value;
+            if (oResult >= 1 && oResult <= 100) {
+                alert("输入有效");
+            }
+            else {
+                alert("输入无效");
+            }
+        }
+        function down() {
+            let oDiv = document.getElementById('div1');
+            oDiv.innerHTML = '松开鼠标';
+            oDiv.style.background = '#1ec5e5';
+        }
+        function up() {
+            let oDiv = document.getElementById('div1');
+            oDiv.innerHTML = '今天天气真不错';
+            oDiv.style.background = '#D94A38';
+            o
+        }
+    </script>
+    <style>
+      #div1 {
+        background: #D94A38;
+        width: 90px;
+        height: 20px;
+        padding: 40px;
+        text-align: center;
+      }
+    </style>
+</head>
+<body>
+    <input type="text" id="input_1" value="请输入数字">
+    <button onclick="judge()">验证</button>
+    <div id="div1" onmousedown="down()" onmouseup="up()">点击鼠标</div>
+</body>
+</html>

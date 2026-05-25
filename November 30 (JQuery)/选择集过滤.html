@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>选择集过滤</title>
+    <script src="../JqueryModule/jquery.js"></script>
+    <script>
+        /*has是通过具体名字来获取标签，eq是通过下标来获取标签*/
+        $(function (){
+            let a = $('div');
+            a.has('#p1').css({'color': 'aqua'}); // 获取id为p1的标签并加上颜色
+            a.eq(1).css({'color': 'red'}); // 在所有div标签中索引第2个div并为其加上颜色
+        })
+    </script>
+
+</head>
+<body>
+    <div>
+        <p id="p1">这是依附在第一个div里面的段落</p>
+    </div>
+    <div>
+        <p class="p2">这是依附在第二个div里面的段落</p>
+    </div>
+</body>
+</html>

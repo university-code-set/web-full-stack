@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>点击事件</title>
+    <script src="../../JqueryModule/jquery.js"></script>
+    <script>
+        $(function () {
+            let a = $('div ul li');
+            let btn = $('#btn');
+            let text1 = $('#text1');
+            a.on('click', function () {
+                $(this).css({'font-size': '20px','color': 'aqua'});  // 点击之后修改字体大小和颜色
+            });
+            btn.on('click', function () {
+                alert(text1.val());  // 将输框中的文本返回
+            })
+        })
+    </script>
+</head>
+<body>
+    <div>
+      <h4>水果列表</h4>
+      <ul>
+          <li>苹果</li>
+          <li>香蕉</li>
+          <li>猕猴桃</li>
+      </ul>
+    </div>
+    <label>
+        <input type="text" value="水果标签" id="text1">
+        <input type="button" value="按钮" id="btn">
+    </label>
+</body>
+</html>

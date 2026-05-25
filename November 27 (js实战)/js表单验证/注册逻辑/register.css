@@ -1,0 +1,59 @@
+body {
+    background: #9b9696;
+}
+
+body div {
+    width: 450px;
+    margin-left: 650px;
+    padding-top: 10px;
+    padding-bottom: 50px;
+    font-size: 19px;
+    background: white;
+    font-weight: bolder;
+}
+
+h2 {
+    text-align: center;
+}
+
+.submit {
+    margin-top: 20px;
+    height: 30px;
+    border-radius: 5px;
+    color: white;
+    background: black;
+    margin-left: 30px;
+    border-left: none;
+    border-top: none;
+}
+
+.reset {
+    background: #a6a4a4;
+    height: 30px;
+    border-radius: 5px;
+    border: none;
+}
+
+form label {
+    margin-left: 30px;
+}
+
+.username, .password1, .password2, .email {
+    border-top: none;
+    border-left: none;
+    border-right: none;
+    width: 200px;
+    margin-top: 25px;
+    margin-left: 45px;
+}
+
+.submit:hover{
+    border-right: none;
+    border-bottom: none;
+    background-color: #b5d5f5;
+    color: black;
+}
+
+.reset:hover {
+    background-color: red;
+}

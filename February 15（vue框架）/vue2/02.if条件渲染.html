@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>if条件渲染</title>
+    <script src="vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <p v-if="seen1" id="if">我是一个if</p>
+        <p v-else-if="seen2" id="else-if">我是一个else-if</p>
+        <p v-else="seen3" id="else">我是一个else</p>
+        <p v-show="seen4" id="show">我是一个show</p>
+        <p v-if="level === 1">青铜</p>
+    </div>
+</body>
+<script>
+    let app = new Vue({
+        el: '#app',
+        data: {
+            seen1: false,
+            seen2: false,
+            seen3: false,
+            seen4: true,
+            level: 1
+        }
+    })
+</script>
+</html>

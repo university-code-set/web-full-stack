@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>选择集转移</title>
+    <script src="../../JqueryModule/jquery.js"></script>
+    <script>
+        $(function () {
+          let a = $('#id_1');  // 选择id为id_1的标签
+          /*以id_1的标签为参照物将属性转移到了一个另一个标签*/
+          a.prev().css({'color': 'aqua', 'font-size': '20px'});
+        });
+    </script>
+</head>
+<body>
+    <div>你好</div>
+    <h4>哈哈哈</h4>
+    <p id="id_1">段落</p>
+    <div>再见</div>
+    <h3>嘻嘻嘻</h3>
+</body>
+</html>

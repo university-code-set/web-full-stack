@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Judge_Month</title>
+    <script>
+        /* 在javascript中：
+        一个等号代表赋值，
+        两个等号代表不带数据类型判断，
+        三个等号代表携带数据类型判断，如果两边的数据类型不一样，那么返回false
+         */
+        var month = 9;
+        function judge(month) {
+            if (month > 0 && month <= 3) {
+                alert("现在是" + month + "月，季节是春季");
+            }
+            else if (month > 3 && month <= 6) {
+                alert("现在是" + month + "月，季节是夏季");
+            }
+            else if (month > 6 && month <= 9) {
+                alert("现在是" + month + "月，季节是秋季");
+            }
+            else {
+                alert("现在是" + month + "月，季节是冬季");
+            }
+        }
+        function output() {
+            for (let i = 0; i < 10; i++) {
+                alert("你好");
+            }
+        }
+        judge(month);
+        output();
+
+
+    </script>
+</head>
+<body>
+    <p>判断季节</p>
+</body>
+</html>

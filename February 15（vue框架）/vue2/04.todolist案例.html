@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>todolist案例</title>
+    <script src="vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <input type="text" v-model="newitem"> <button @click="addItem">添加</button>
+        <hr>
+        <ul>
+            <li v-for="(item, index) in items">
+                <a href="javascript:" v-on:click="upItem(index)">↑</a>
+                <span>{{item}}</span>
+                <a href="javascript:" v-on:click="downItem(index)">↓</a>
+                <a href="javascript:" v-on:click="deleteItem(index)">删除</a>
+            </li>
+        </ul>
+
+    </div>
+</body>
+<script>
+    let app = new Vue({
+        el: '#app',
+        data: {
+            items: ["有机化学基础", "化学反应原理", "学习新思想争做新青年"],
+            newitem: '',
+        },
+        methods: {
+            upItem: function (index) {
+                current = this.items[index];
+                this.items.splice(index, 1);
+                this.items.splice(index-1, 0, current);
+            },
+            downItem: function (index) {
+                current = this.items[index];
+                this.items.splice(index, 1);
+                this.items.splice(index+1, 0, current);
+            },
+            addItem: function() {  // 添加
+                this.items.push(this.newitem);
+            },
+            deleteItem: function (index) {  // 删除
+                this.items.splice(index, 1);
+            }
+        }
+    })
+</script>
+</html>

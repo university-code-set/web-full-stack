@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>鼠标悬停与离开事件</title>
+    <script src="../../JqueryModule/jquery.js"></script>
+    <style>
+        #div1 {
+            background: #11aee2;
+            height: 100px;
+            width: 100px;
+            text-align: center;
+        }
+    </style>
+    <script>
+        $(function () {
+            let a = $('#div1');
+            a.on('mouseover', function () {
+                $(this).css({"background": 'red'});
+            });
+            a.on('mouseout', function () {
+                $(this).css({"background": 'blue'});
+            });
+        });
+    </script>
+</head>
+<body>
+    <div id="div1">请碰我</div>
+</body>
+</html>

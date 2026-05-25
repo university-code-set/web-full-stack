@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>innerHTML</title>
+    <script>
+        window.onload = function () {
+            let oDiv = document.getElementById('div1');
+            let oTxt = oDiv.innerHTML;  // 通过innerHTML读取标签的内容
+            alert(oTxt)
+            oDiv.innerHTML = '<a href="https://ww.baidu.com">百度</a>'  // 将这个标签修改成a标签
+        }
+    </script>
+
+</head>
+<body>
+  <div class="d1" id="div1">这是一个div标签</div>
+</body>
+</html>

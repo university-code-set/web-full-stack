@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>第一个vue应用</title>
+    <script src="vue.js"></script>
+</head>
+<body>
+<div id="app">
+    <p>{{message}}</p>
+    <a v-bind:href="url">鼠标点击这里有惊喜</a>
+    <p :title="show">鼠标放在这里</p>
+</div>
+</body>
+<script type="text/javascript">
+    let app = new Vue({  // 创建一个vue对象
+        el: '#app',
+        data: {
+            message: 'Hello Vue!',  // 替换message的值
+            url: 'https://www.baidu.com',
+            show: '当前时间是：' + new Date().toLocaleString()  // 显示当前时间
+        }
+    })
+</script>
+</html>

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+</head>
+<body>
+    <h1>{{ city }}</h1>
+<!--    从context的最外层进行索引-->
+    <h1>{{ more.name }}</h1>
+    <h1>{{ more }}</h1>
+    <h1>{{ alist }}</h1>
+    <h1>{{ alist.0 }}</h1>
+<!--    循环语句-->
+    <span>
+        {% for data in alist %}
+        <p>{{ data }}</p>
+        {% endfor %}
+    </span>
+<!--    条件判断语句-->
+    <h1>l
+        {% if more.age >= 18 %}
+        大学
+        {% elif more.age <= 60 %}
+        老年人
+        {% else %}
+        小学生
+        {% endif %}
+    </h1>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ch">
+<head>
+    <meta charset="UTF-8">
+    <title>获取和设置元素内容</title>
+    <script src="../JqueryModule/jquery.js"></script>
+    <script>
+        $(function () {
+            let a = $('input');
+            let t = a.prop('type'); // 获取属性
+            a.prop({'class': 'c1'}); //修改属性,如果没有该属性则新增该组属性
+            a.val();  // 使用val方法获取value属性
+            a.val('李四'); // 通过val方法修改值
+            let d = $('div');
+            let text = d.html(); // 获取div里面的所有内容（包括标签）
+            d.html('<a>hello</a>') // 修改div里面的所有内容
+        })
+    </script>
+</head>
+<body>
+    <p>我是一个段落标签</p>
+    <input type="text" class="i_1" id="i1" name="username" value="张三">
+    <div>
+        <span>你好</span>
+    </div>
+</body>
+</html>

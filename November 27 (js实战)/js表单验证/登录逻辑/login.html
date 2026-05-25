@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="zh-cn">
+<head>
+    <meta charset="UTF-8">
+    <title>登录页面</title>
+    <link rel="stylesheet" href="login.css">
+    <script type="text/javascript" src="login.js"></script>
+</head>
+<body>
+    <div class="login" onsubmit="return login_form()">
+        <form method="post">
+            <div class="title"><h3>login</h3></div>
+            <label><input type="text" id="username" class="username" placeholder="username"></label><br/>
+            <label><input type="password" id="password" class="password" placeholder="password"></label><br/>
+            <span id="tips"></span><br/>
+            <input type="submit" value="登录" class="login_bt">
+            <p class="tips">没有账号？-><a class="register" href="#">注册</a></p>
+        </form>
+    </div>
+</body>
+</html>

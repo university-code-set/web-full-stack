@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Title</title>
+    <script src="vue.js"></script>
+</head>
+<body>
+    <div id="app">
+        <p>列表长度大于0吗？</p>
+        <p>{{ list }}</p>
+        <p>{{ is_grate_than_zero }}</p>
+    </div>
+</body>
+<script>
+    const {reactive, computed, createApp} = Vue
+    app = createApp({
+        setup() {
+            var list = reactive([1, 2, 3])
+            var is_grate_than_zero = computed(function (){
+                return list.length > 0 ? 'yes' : 'no'
+            })
+            return {
+                is_grate_than_zero,  // 此时是一个变量而不是函数
+                list
+            }
+        }
+    }).mount('#app')
+</script>
+</html>
